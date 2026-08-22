@@ -1,0 +1,28 @@
+
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "email": "jimmy@neutron.com"
+}
+###
+
+POST http://localhost:8080/admin/reset
+Content-Type: text/plain
+###
+
+POST http://localhost:8080/api/chirps
+Content-Type: application/json
+
+{
+  "body": "Hello, world!",
+  "user_id": "3dc611ef-c82d-43c4-a5c9-550d9693388b"
+}
+###
+
+GET http://localhost:8080/api/chirps
+Content-Type: text/plain
+###
+
+GET http://localhost:8080/api/chirps/5900e8b4-389d-42dc-bae3-1dd83f84164a
+###
